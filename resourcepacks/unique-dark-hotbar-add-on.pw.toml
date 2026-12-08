@@ -1,0 +1,13 @@
+name = "Unique Dark - Hotbar Add-On"
+filename = "UD - Hotbar add-on 1.20.2-26.x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4b75e17f8876182dc99f4ec142d9c8b2b04b3249"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7900698
+project-id = 1348920

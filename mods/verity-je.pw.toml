@@ -1,0 +1,13 @@
+name = "Verity JE"
+filename = "verity-3.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c5ce7248d1594bb1059e5de54ae9b4adf4de0d2a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8346795
+project-id = 1591438

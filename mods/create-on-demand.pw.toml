@@ -1,0 +1,13 @@
+name = "Create: On Demand"
+filename = "create_on_demand-neoforge-1.21.1-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0331fda717f1057395180737d2361a32347690eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9485301
+project-id = 1758836

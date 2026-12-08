@@ -1,0 +1,14 @@
+#Allow Verity to kick you from the server.
+canCrash = true
+#Play the Verity Edit on the startup of the client.
+playVideo = true
+#Require 'Verity' in every sentence to speak to him.
+requireVerity = false
+#Use the OS's built-in narrator (Windows, macOS, Linux) instead of Groq cloud TTS.
+useNativeTts = false
+
+[AISettings]
+	#Put your Groq API Key here to give Verity a brain.
+	apiKey = ""
+	#Choose the AI intelligence level: Fast-lite, Fast, or Intelligent.
+	aiModel = "Fast"

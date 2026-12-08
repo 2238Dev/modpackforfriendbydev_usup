@@ -1,0 +1,13 @@
+name = "FancyMenu"
+filename = "fancymenu_neoforge_3.11.1_MC_1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bc9936a63332b56ee35917559eb32568a3097ce0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10089242
+project-id = 367706

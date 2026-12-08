@@ -1,0 +1,13 @@
+name = "Angel's Weather"
+filename = "Angel-s-Weather-1.9.3d.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "20420b656c2bb81af78f593b184e1c30c229c450"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9594202
+project-id = 943396

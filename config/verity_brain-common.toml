@@ -1,0 +1,17 @@
+#Enable Smiley's Better Brain. When on, Verity's text AI uses Gemini 3.1 Flash-Lite instead of Groq/OpenRouter.
+enabled = true
+#Your Google Gemini API key (https://aistudio.google.com/apikey).
+#When Smiley's Better Vision is also installed, this same key is used for the combined multimodal call.
+apiKey = ""
+#Gemini thinking depth: FAST (minimal), BALANCED (low), SMART (medium).
+#Faster is snappier; smarter reasons more deeply but may respond slower.
+#Allowed Values: FAST, BALANCED, SMART
+thinkingLevel = "BALANCED"
+#When enabled, Verity can store durable facts the player explicitly asks him to remember,
+#outside the short-term chat window. Survives world restarts.
+memoryEnabled = true
+#How many recent chat messages Verity keeps in short-term memory (replaces Verity's default of 10).
+#Persists across world restarts. Higher values improve recall of past conversation but may slow responses.
+# Default: 20
+# Range: 10 ~ 100
+shortTermHistorySize = 20

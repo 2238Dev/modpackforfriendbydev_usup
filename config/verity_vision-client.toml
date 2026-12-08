@@ -1,0 +1,17 @@
+#Enable Smiley's Better Vision. Press G to save a HUD-less capture; the next chat
+#message is sent with that screenshot. Press H to delete the current capture.
+enabled = true
+#Your Google Gemini API key (https://aistudio.google.com/apikey).
+#Not required when Smiley's Better Brain owns multimodal vision (use Brain's key).
+apiKey = ""
+#System instructions sent to the Gemini vision model (standalone describe mode).
+systemInstructions = "You are Verity. You describe Minecraft screenshots, concisely. Only describe what the prompt is referring to."
+#The intro line prepended to the vision description that is fed to Verity's text AI
+#(standalone describe mode).
+visionPrompt = "The player is showing you their current in-game view."
+#When enabled, vision-augmented prompts are not stored in Verity's chat memory.
+#This keeps Verity from confusing old image descriptions with new ones.
+ephemeral = true
+#Disable Verity's built-in 'block the player is looking at' ability for messages
+#that include a saved capture. Prevents conflict with the screenshot.
+disableLookingAtForVision = true

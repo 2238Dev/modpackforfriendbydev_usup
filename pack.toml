@@ -1,0 +1,13 @@
+name = "Variety"
+author = "2238Dev"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "deafc3e1c43ffbb235c12ba4725291014b2f5522fb7786ff4e40663908271094"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

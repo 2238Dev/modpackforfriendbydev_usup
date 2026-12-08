@@ -1,0 +1,13 @@
+name = "project-1608717"
+filename = "Smiley's Better Voice-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f7e8bf23f663d7a75c0eab5a1f631713ca4ef7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8440512
+project-id = 1608717

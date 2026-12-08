@@ -1,0 +1,13 @@
+name = "project-1609455"
+filename = "Smiley's Better Vision-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c2ede2197fa8fc17a49740a9fa2b80e2b2bd2c95"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8451724
+project-id = 1609455

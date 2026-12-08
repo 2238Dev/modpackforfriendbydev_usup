@@ -1,0 +1,13 @@
+name = "Unique Dark Refined"
+filename = "UD-Refined-Lite-1.20.2-26.x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0758817e2d1160a66288e8cb19665192c10ebfba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9917291
+project-id = 983201

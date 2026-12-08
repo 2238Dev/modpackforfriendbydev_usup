@@ -1,0 +1,13 @@
+name = "project-1610054"
+filename = "Smiley's Better Brain-2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f60ccb53f92bf4d9a94c56200ee815292dc44162"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8462120
+project-id = 1610054
